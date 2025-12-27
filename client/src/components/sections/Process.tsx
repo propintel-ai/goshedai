@@ -28,17 +28,17 @@ const steps = [
 export function Process() {
   return (
     <section className="py-24 bg-background relative overflow-hidden">
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-[600px] bg-emerald-500/5 blur-[120px] rounded-full pointer-events-none" />
+      <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-secondary/5 rounded-full blur-3xl translate-y-1/2" />
 
       <div className="container relative z-10 mx-auto px-4 md:px-6">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-block text-[10px] font-bold text-emerald-400 mb-4 px-3 py-1 rounded-full border border-emerald-500/20 bg-emerald-500/5 uppercase tracking-[0.2em]">Our Promise</div>
-          <h2 className="text-4xl md:text-5xl font-display font-bold mb-4">
-            One seamless digital solution. <br />
-            <span className="text-emerald-400">Growth you feel every day.</span>
+          <div className="text-sm text-primary font-medium mb-4">Our Methodology</div>
+          <h2 className="text-4xl md:text-5xl font-display font-bold">
+            A Complete Digital Transformation.<br />
+            <span className="text-primary">Four Strategic Steps.</span>
           </h2>
-          <p className="text-sm text-white/40 font-medium leading-relaxed max-w-xl mx-auto">
-            Our team plans, optimizes, executes, and refines everything so you move forward.
+          <p className="text-muted-foreground mt-4">
+            From assessment to optimization - we handle everything for your secure, automated, and scalable business.
           </p>
         </div>
 
