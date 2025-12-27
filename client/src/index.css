@@ -61,40 +61,44 @@
 }
 
 :root {
-  /* Dark Teal Theme with Bright Green Accent */
-  --background: 160 70% 10%;
-  --foreground: 160 10% 95%;
+  /* Goshed.ai Brand Palette */
+  /* #50C878 (Emerald) -> HSL 140, 52%, 55% */
+  /* #004B3B (Deep Teal) -> HSL 167, 100%, 15% */
+  /* #0B3D2E (Darker Forest) -> HSL 163, 69%, 15% */
+  
+  --background: 167 100% 15%; /* #004B3B */
+  --foreground: 140 10% 95%;
 
-  --card: 165 60% 14%;
-  --card-foreground: 160 10% 95%;
+  --card: 163 69% 10%; /* #0B3D2E dark variant */
+  --card-foreground: 140 10% 95%;
 
-  --popover: 160 70% 10%;
-  --popover-foreground: 160 10% 95%;
+  --popover: 167 100% 10%;
+  --popover-foreground: 140 10% 95%;
 
-  /* Bright Green Primary */
-  --primary: 145 60% 54%;
-  --primary-foreground: 160 70% 10%;
+  /* #50C878 Emerald Primary */
+  --primary: 140 52% 55%;
+  --primary-foreground: 167 100% 10%;
 
-  --secondary: 165 80% 40%;
-  --secondary-foreground: 160 10% 95%;
+  --secondary: 163 69% 30%;
+  --secondary-foreground: 140 10% 95%;
 
-  --muted: 160 50% 20%;
-  --muted-foreground: 160 20% 65%;
+  --muted: 167 50% 20%;
+  --muted-foreground: 140 20% 65%;
 
-  --accent: 145 60% 54%;
-  --accent-foreground: 160 70% 10%;
+  --accent: 140 52% 55%;
+  --accent-foreground: 167 100% 10%;
 
   --destructive: 0 62.8% 30.6%;
-  --destructive-foreground: 160 10% 95%;
+  --destructive-foreground: 140 10% 95%;
 
-  --border: 165 70% 20%;
-  --input: 165 70% 20%;
-  --ring: 145 60% 54%;
+  --border: 167 70% 20%;
+  --input: 167 70% 20%;
+  --ring: 140 52% 55%;
 
   --radius: 0.5rem;
   
-  --chart-1: 145 60% 54%;
-  --chart-2: 165 80% 40%;
+  --chart-1: 140 52% 55%;
+  --chart-2: 163 69% 30%;
   --chart-3: 140 50% 50%;
   --chart-4: 170 70% 45%;
   --chart-5: 150 65% 50%;
@@ -118,7 +122,7 @@
   }
   
   .text-gradient {
-    @apply bg-clip-text text-transparent bg-linear-to-r from-primary via-secondary to-primary bg-[length:200%_auto] animate-pulse-glow;
+    @apply bg-clip-text text-transparent bg-linear-to-r from-primary via-emerald-400 to-primary bg-[length:200%_auto] animate-pulse-glow;
   }
   
   .glow-effect {

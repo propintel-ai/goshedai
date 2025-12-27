@@ -47,7 +47,7 @@ export function Partnership() {
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
           >
-            <Button size="lg" className="bg-emerald-500 hover:bg-emerald-400 text-black font-black px-8 h-12 rounded-xl shadow-[0_0_20px_rgba(16,185,129,0.3)] transition-all hover:scale-105">
+            <Button size="lg" className="bg-primary hover:bg-primary/90 text-black font-black px-8 h-12 rounded-xl shadow-[0_0_20px_rgba(80,200,120,0.3)] transition-all hover:scale-105">
               See What We Do
             </Button>
           </motion.div>
@@ -99,7 +99,7 @@ export function Partnership() {
               </div>
 
               <div className="flex flex-col gap-4 pt-4 sm:flex-row">
-                <Button size="lg" className="bg-emerald-500 hover:bg-emerald-400 text-black font-bold h-14 px-8 rounded-xl flex-1 sm:flex-none">
+                <Button size="lg" className="bg-primary hover:bg-primary/90 text-black font-bold h-14 px-8 rounded-xl flex-1 sm:flex-none">
                   Schedule Free Consultation
                 </Button>
                 <Button size="lg" variant="outline" className="border-white/10 text-white hover:bg-white/5 h-14 px-8 rounded-xl flex-1 sm:flex-none">
