@@ -189,7 +189,7 @@ export function Services() {
               
               <div className="relative bg-[#0a0a0a]/90 backdrop-blur-2xl border border-white/5 rounded-[2.5rem] overflow-hidden flex flex-col md:flex-row h-auto md:h-[360px]">
                 {/* Text Content */}
-                <div className="flex-1 p-10 md:p-14 flex flex-col justify-center">
+                <div className="flex-1 p-10 md:p-14 flex flex-col justify-center bg-black">
                   <div className="flex items-center gap-2 mb-8">
                     <div className="bg-white/5 border border-white/10 px-4 py-2 rounded-xl flex items-center gap-2">
                       <service.badgeIcon size={16} className="text-emerald-400" />
@@ -197,15 +197,15 @@ export function Services() {
                     </div>
                   </div>
                   
-                  <h3 className="text-3xl md:text-4xl font-bold text-emerald-400 mb-6 leading-tight font-display">
+                  <h3 className="text-5xl md:text-6xl font-bold text-emerald-400 mb-8 leading-tight font-display">
                     {service.title}
                   </h3>
                   
-                  <div className="space-y-4">
+                  <div className="space-y-6">
                     {service.features.map((feature, fIndex) => (
-                      <div key={fIndex} className="flex items-center gap-3 text-base text-white/70">
-                        <div className="w-5 h-5 rounded-full bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center">
-                          <CheckCircle2 size={12} className="text-emerald-500" />
+                      <div key={fIndex} className="flex items-center gap-4 text-lg text-white/80">
+                        <div className="w-6 h-6 rounded-full border-2 border-emerald-500/30 flex items-center justify-center">
+                          <div className="w-2.5 h-2.5 rounded-full border-2 border-emerald-500" />
                         </div>
                         <span className="font-medium">{feature}</span>
                       </div>
@@ -214,7 +214,7 @@ export function Services() {
                 </div>
 
                 {/* Visual Content Area */}
-                <div className="flex-1 bg-gradient-to-r from-emerald-500/[0.08] to-transparent flex items-center justify-center p-8">
+                <div className="flex-1 bg-[#050505] flex items-center justify-center p-8 border-l border-white/5">
                    <div className="w-full h-full max-w-[540px]">
                       {service.visual}
                    </div>
