@@ -61,47 +61,40 @@
 }
 
 :root {
-  /* Goshed.ai Brand Palette */
-  /* #50C878 (Emerald) -> HSL 140, 52%, 55% */
-  /* #004B3B (Deep Teal) -> HSL 167, 100%, 15% */
-  /* #0B3D2E (Darker Forest) -> HSL 163, 69%, 15% */
-  
-  --background: 167 100% 15%; /* #004B3B */
-  --foreground: 140 10% 95%;
+  /* Goshed.ai Brand Palette - Inspiration matching dark moody green */
+  --background: 160 50% 3%; /* Extremely dark green-black */
+  --foreground: 160 10% 95%;
 
-  --card: 163 69% 10%; /* #0B3D2E dark variant */
-  --card-foreground: 140 10% 95%;
+  --card: 160 50% 6%;
+  --card-foreground: 160 10% 95%;
 
-  --popover: 167 100% 10%;
-  --popover-foreground: 140 10% 95%;
+  --popover: 160 50% 4%;
+  --popover-foreground: 160 10% 95%;
 
   /* #50C878 Emerald Primary */
-  --primary: 140 52% 55%;
-  --primary-foreground: 167 100% 10%;
+  --primary: 145 60% 54%;
+  --primary-foreground: 160 70% 5%;
 
-  --secondary: 163 69% 30%;
-  --secondary-foreground: 140 10% 95%;
+  --secondary: 165 80% 40%;
+  --secondary-foreground: 160 10% 95%;
 
-  --muted: 167 50% 20%;
-  --muted-foreground: 140 20% 65%;
+  --muted: 160 30% 12%;
+  --muted-foreground: 160 10% 65%;
 
-  --accent: 140 52% 55%;
-  --accent-foreground: 167 100% 10%;
+  --accent: 145 60% 54%;
+  --accent-foreground: 160 70% 5%;
 
   --destructive: 0 62.8% 30.6%;
-  --destructive-foreground: 140 10% 95%;
+  --destructive-foreground: 160 10% 95%;
 
-  --border: 167 70% 20%;
-  --input: 167 70% 20%;
-  --ring: 140 52% 55%;
+  --border: 160 30% 15%;
+  --input: 160 30% 15%;
+  --ring: 145 60% 54%;
 
   --radius: 0.5rem;
   
-  --chart-1: 140 52% 55%;
-  --chart-2: 163 69% 30%;
-  --chart-3: 140 50% 50%;
-  --chart-4: 170 70% 45%;
-  --chart-5: 150 65% 50%;
+  --chart-1: 145 60% 54%;
+  --chart-2: 165 80% 40%;
 }
 
 @layer base {
@@ -109,7 +102,12 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground font-sans antialiased;
+    @apply bg-background text-foreground font-sans antialiased selection:bg-primary/30;
+    background-image: 
+      radial-gradient(circle at 50% -20%, hsl(var(--primary) / 0.15), transparent 60%),
+      radial-gradient(circle at 0% 50%, hsl(var(--primary) / 0.05), transparent 40%),
+      radial-gradient(circle at 100% 80%, hsl(var(--primary) / 0.08), transparent 50%);
+    background-attachment: fixed;
   }
   h1, h2, h3, h4, h5, h6 {
     @apply font-display tracking-tight;
@@ -118,14 +116,19 @@
 
 @layer utilities {
   .glass-card {
-    @apply bg-card/50 backdrop-blur-md border border-white/10 shadow-xl;
+    @apply bg-card/40 backdrop-blur-xl border border-white/5 shadow-2xl;
   }
   
   .text-gradient {
-    @apply bg-clip-text text-transparent bg-linear-to-r from-primary via-emerald-400 to-primary bg-[length:200%_auto] animate-pulse-glow;
+    @apply bg-clip-text text-transparent bg-linear-to-r from-white via-primary to-white bg-[length:200%_auto] animate-pulse-glow;
   }
   
   .glow-effect {
-    box-shadow: 0 0 20px -5px hsl(var(--primary) / 0.3);
+    box-shadow: 0 0 40px -10px hsl(var(--primary) / 0.2);
+  }
+
+  .bg-grid-pattern {
+    background-image: radial-gradient(circle at 1px 1px, hsl(var(--primary) / 0.05) 1px, transparent 0);
+    background-size: 40px 40px;
   }
 }
