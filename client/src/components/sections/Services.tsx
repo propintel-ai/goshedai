@@ -8,7 +8,7 @@ const services = [
     title: "Business Process Automation",
     badge: "Automation",
     badgeIcon: Zap,
-    features: ["End-to-end process management", "AI-powered workflow optimization", "Save time & money through automation"],
+    features: ["Save time and money by automating repetitive workflows and tasks.", "AI-powered workflow automation", "Custom integrations & APIs"],
     visual: (
       <div className="relative w-full h-full flex flex-col justify-center px-8">
         <div className="flex items-center justify-between mb-8">
