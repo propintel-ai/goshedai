@@ -11,31 +11,31 @@ const services = [
     features: ["End-to-end process management", "AI-powered workflow optimization", "Save time & money through automation"],
     visual: (
       <div className="relative w-full h-full flex flex-col justify-center px-8">
-        <div className="flex items-center gap-4 mb-2">
-          <div className="text-3xl font-bold text-white">10%</div>
-          <div className="flex items-center gap-1 text-emerald-400 text-xs font-medium">
-            <ArrowUpRight size={14} />
+        <div className="flex items-center justify-between mb-8">
+          <div className="text-4xl font-bold text-white tracking-tight">10%</div>
+          <div className="flex items-center gap-1.5 text-emerald-400 text-[11px] font-bold uppercase tracking-wider">
+            <ArrowUpRight size={14} strokeWidth={3} />
             Increased vs Last week
           </div>
         </div>
         
-        <div className="flex items-center gap-4 relative py-4">
-          <div className="w-14 h-14 rounded-full bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center relative">
+        <div className="flex items-center gap-6 relative py-4">
+          <div className="w-14 h-14 rounded-full bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center relative">
             <div className="absolute inset-0 bg-emerald-500/20 rounded-full animate-ping" />
             <div className="w-6 h-6 bg-emerald-500 rounded-lg rotate-45" />
           </div>
           
-          <div className="flex-1 h-[2px] bg-emerald-500/20 relative">
+          <div className="flex-1 h-[2px] bg-emerald-500/10 relative">
             <div className="absolute inset-0 bg-emerald-500/40" style={{ width: '60%' }} />
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 px-6 py-2 bg-[#0a0a0a] border border-emerald-500/30 rounded-full text-[11px] text-white font-medium whitespace-nowrap">
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 px-5 py-1.5 bg-[#0a0a0a] border border-white/10 rounded-full text-[10px] text-white/80 font-bold uppercase tracking-widest whitespace-nowrap">
               Boost Performance
             </div>
           </div>
 
-          <div className="w-48 h-28 bg-[#0a0a0a] border border-emerald-500/20 rounded-2xl p-4 flex flex-col justify-center items-center relative overflow-hidden">
+          <div className="w-44 h-24 bg-[#0a0a0a] border border-white/10 rounded-2xl p-4 flex flex-col justify-center items-center relative overflow-hidden">
             <div className="absolute inset-0 bg-emerald-500/5" />
             <svg className="w-full h-full" viewBox="0 0 100 50">
-              <path d="M 10 45 A 40 40 0 0 1 90 45" fill="none" stroke="rgba(255,255,255,0.1)" strokeWidth="8" strokeLinecap="round" />
+              <path d="M 10 45 A 40 40 0 0 1 90 45" fill="none" stroke="rgba(255,255,255,0.05)" strokeWidth="8" strokeLinecap="round" />
               <motion.path 
                 d="M 10 45 A 40 40 0 0 1 90 45" 
                 fill="none" 
@@ -46,14 +46,14 @@ const services = [
                 animate={{ pathLength: 0.75 }}
                 transition={{ duration: 2, ease: "easeOut" }}
               />
-              <text x="50" y="42" textAnchor="middle" fill="white" className="text-[12px] font-bold">75%</text>
+              <text x="50" y="42" textAnchor="middle" fill="white" className="text-[14px] font-black tracking-tighter">75%</text>
             </svg>
           </div>
         </div>
         
-        <div className="flex gap-8 text-[10px] font-mono text-white/40 mt-2">
-          <div className="flex gap-2"><span>Profit :</span> <span className="text-white/60">Product S : $7,500</span></div>
-          <div className="flex gap-2 ml-10"><span>Product A : $4,700</span></div>
+        <div className="flex gap-12 text-[9px] font-bold text-white/30 uppercase tracking-[0.2em] mt-8">
+          <div className="flex gap-3"><span>Profit :</span> <span className="text-white/60">Product S : $7,500</span></div>
+          <div className="flex gap-3"><span>Product A : $4,700</span></div>
         </div>
       </div>
     )
@@ -64,25 +64,25 @@ const services = [
     badgeIcon: Laptop,
     features: ["Managed IT support & systems", "Virtual AI-driven IT department", "Proactive system management"],
     visual: (
-      <div className="relative w-full h-full bg-black/40 rounded-[2rem] border border-white/5 p-6 flex gap-3 overflow-hidden">
-        <div className="w-[45%] flex flex-col gap-2">
-          <div className="flex-1 rounded-2xl overflow-hidden relative group">
-            <img src={itIcon} alt="IT" className="w-full h-full object-cover" />
-            <div className="absolute bottom-3 left-3 flex items-center gap-2 px-2 py-1 bg-black/60 backdrop-blur-md rounded-lg border border-white/10">
-              <div className="w-3 h-3 bg-emerald-500 rounded-sm" />
-              <span className="text-[10px] font-bold text-white">Support</span>
+      <div className="relative w-full h-full flex gap-4 p-4 overflow-hidden">
+        <div className="w-[45%] flex flex-col gap-3">
+          <div className="flex-1 rounded-2xl overflow-hidden relative group border border-white/10 bg-[#0a0a0a]">
+            <img src={itIcon} alt="IT" className="w-full h-full object-cover opacity-80" />
+            <div className="absolute bottom-4 left-4 flex items-center gap-2 px-3 py-1.5 bg-black/80 backdrop-blur-xl rounded-lg border border-white/10">
+              <div className="w-2.5 h-2.5 bg-emerald-500 rounded-sm shadow-[0_0_10px_rgba(16,185,129,0.5)]" />
+              <span className="text-[10px] font-bold text-white uppercase tracking-wider">Support</span>
             </div>
           </div>
         </div>
-        <div className="w-[55%] grid grid-cols-2 gap-2">
-          <div className="bg-emerald-600 rounded-xl flex items-center justify-center text-[10px] font-bold text-white/90">Uptime</div>
-          <div className="bg-emerald-500 rounded-xl flex items-center justify-center text-[10px] font-bold text-black/80">Support</div>
-          <div className="bg-[#1a1a1a] border border-white/5 rounded-xl flex items-center justify-center text-[10px] font-bold text-white/40">Active</div>
-          <div className="bg-white rounded-xl flex items-center justify-center text-[10px] font-bold text-black/80">Monitor</div>
-          <div className="col-span-2 bg-white rounded-2xl flex flex-col items-center justify-center p-4">
-            <div className="text-3xl font-bold text-black leading-none">AI</div>
-            <div className="mt-4 text-[11px] font-bold text-black">Driven Support</div>
-            <div className="text-[9px] text-black/40 uppercase">Always On</div>
+        <div className="w-[55%] grid grid-cols-2 gap-3">
+          <div className="bg-emerald-500/90 rounded-xl flex items-center justify-center text-[10px] font-black uppercase tracking-widest text-black">Uptime</div>
+          <div className="bg-emerald-500/90 rounded-xl flex items-center justify-center text-[10px] font-black uppercase tracking-widest text-black">Support</div>
+          <div className="bg-white/5 border border-white/10 rounded-xl flex items-center justify-center text-[10px] font-bold uppercase tracking-widest text-white/40">Active</div>
+          <div className="bg-white rounded-xl flex items-center justify-center text-[10px] font-black uppercase tracking-widest text-black">Monitor</div>
+          <div className="col-span-2 bg-white rounded-2xl flex flex-col items-center justify-center p-6 shadow-2xl">
+            <div className="text-4xl font-black text-black tracking-tighter leading-none mb-1">AI</div>
+            <div className="text-[11px] font-black text-black uppercase tracking-widest">Driven Support</div>
+            <div className="mt-2 text-[8px] text-black/40 font-bold uppercase tracking-widest">Always On</div>
           </div>
         </div>
       </div>
@@ -95,43 +95,43 @@ const services = [
     features: ["Hardening & monitoring", "Comprehensive threat protection", "Real-time security insights"],
     visual: (
       <div className="relative w-full h-full flex flex-col justify-center px-8">
-        <div className="flex items-center gap-4 mb-2">
-          <div className="text-3xl font-bold text-white">100%</div>
-          <div className="flex items-center gap-1 text-emerald-400 text-xs font-medium">
-            <Shield size={14} />
+        <div className="flex items-center justify-between mb-8">
+          <div className="text-4xl font-bold text-white tracking-tight">100%</div>
+          <div className="flex items-center gap-1.5 text-emerald-400 text-[11px] font-bold uppercase tracking-wider">
+            <Shield size={14} strokeWidth={3} />
             Protection Active
           </div>
         </div>
         
-        <div className="flex items-center gap-4 relative py-4">
-          <div className="w-14 h-14 rounded-full bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center relative">
-            <div className="absolute inset-0 bg-emerald-500/20 rounded-full animate-pulse" />
-            <Shield className="w-6 h-6 text-emerald-500" />
+        <div className="flex items-center gap-6 relative py-4">
+          <div className="w-14 h-14 rounded-full bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center relative">
+            <div className="absolute inset-0 bg-emerald-500/20 rounded-full animate-pulse shadow-[0_0_20px_rgba(16,185,129,0.2)]" />
+            <Shield className="w-6 h-6 text-emerald-500" strokeWidth={2.5} />
           </div>
           
-          <div className="flex-1 h-[2px] bg-emerald-500/20 relative">
+          <div className="flex-1 h-[2px] bg-emerald-500/10 relative">
             <div className="absolute inset-0 bg-emerald-500/40" style={{ width: '100%' }} />
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 px-6 py-2 bg-[#0a0a0a] border border-emerald-500/30 rounded-full text-[11px] text-white font-medium whitespace-nowrap">
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 px-5 py-1.5 bg-[#0a0a0a] border border-white/10 rounded-full text-[10px] text-white/80 font-bold uppercase tracking-widest whitespace-nowrap">
               System Hardened
             </div>
           </div>
 
-          <div className="w-48 h-28 bg-[#0a0a0a] border border-emerald-500/20 rounded-2xl p-4 flex flex-col justify-center items-center relative overflow-hidden">
+          <div className="w-44 h-24 bg-[#0a0a0a] border border-white/10 rounded-2xl p-4 flex flex-col justify-center items-center relative overflow-hidden">
             <div className="absolute inset-0 bg-emerald-500/5" />
             <div className="text-center">
-              <div className="text-xs text-white/40 mb-1 font-mono">ENCRYPTION</div>
-              <div className="text-lg font-bold text-white font-mono">SECURE</div>
-              <div className="mt-2 flex gap-1 justify-center">
+              <div className="text-[9px] text-white/30 mb-2 font-bold uppercase tracking-[0.2em]">Encryption</div>
+              <div className="text-xl font-black text-white tracking-tighter">SECURE</div>
+              <div className="mt-3 flex gap-1.5 justify-center">
                 {[1, 2, 3, 4].map(i => (
-                  <div key={i} className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse" style={{ animationDelay: `${i * 0.2}s` }} />
+                  <div key={i} className="w-1.5 h-1.5 bg-emerald-500 rounded-full animate-pulse shadow-[0_0_8px_rgba(16,185,129,0.5)]" style={{ animationDelay: `${i * 0.2}s` }} />
                 ))}
               </div>
             </div>
           </div>
         </div>
         
-        <div className="flex gap-8 text-[10px] font-mono text-white/40 mt-2">
-          <div className="flex gap-2"><span>Status :</span> <span className="text-emerald-400">Threats Neutralized</span></div>
+        <div className="flex gap-12 text-[9px] font-bold text-white/30 uppercase tracking-[0.2em] mt-8">
+          <div className="flex gap-3"><span>Status :</span> <span className="text-emerald-400 font-black">Threats Neutralized</span></div>
         </div>
       </div>
     )
@@ -142,25 +142,28 @@ const services = [
     badgeIcon: MonitorSmartphone,
     features: ["Web presence & online growth", "Custom internal business tools", "Modern digital solutions"],
     visual: (
-      <div className="relative w-full h-full bg-black/40 rounded-[2rem] border border-white/5 p-6 flex gap-3 overflow-hidden">
-        <div className="w-[45%] flex flex-col gap-2">
-          <div className="flex-1 rounded-2xl overflow-hidden relative group border border-white/10">
-            <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/20 to-transparent" />
-            <div className="absolute bottom-3 left-3 flex items-center gap-2 px-2 py-1 bg-black/60 backdrop-blur-md rounded-lg border border-white/10">
-              <div className="w-3 h-3 bg-emerald-500 rounded-sm" />
-              <span className="text-[10px] font-bold text-white">Web</span>
+      <div className="relative w-full h-full flex gap-4 p-4 overflow-hidden">
+        <div className="w-[45%] flex flex-col gap-3">
+          <div className="flex-1 rounded-2xl overflow-hidden relative group border border-white/10 bg-[#0a0a0a]">
+            <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/30 via-transparent to-transparent opacity-40" />
+            <div className="absolute bottom-4 left-4 flex items-center gap-2 px-3 py-1.5 bg-black/80 backdrop-blur-xl rounded-lg border border-white/10">
+              <div className="w-2.5 h-2.5 bg-emerald-500 rounded-sm shadow-[0_0_10px_rgba(16,185,129,0.5)]" />
+              <span className="text-[10px] font-bold text-white uppercase tracking-wider">Web</span>
+            </div>
+            <div className="absolute inset-0 flex items-center justify-center opacity-10">
+              <MonitorSmartphone size={80} strokeWidth={1} />
             </div>
           </div>
         </div>
-        <div className="w-[55%] grid grid-cols-2 gap-2">
-          <div className="bg-emerald-600 rounded-xl flex items-center justify-center text-[10px] font-bold text-white/90">Responsive</div>
-          <div className="bg-emerald-500 rounded-xl flex items-center justify-center text-[10px] font-bold text-black/80">UX/UI</div>
-          <div className="bg-[#1a1a1a] border border-white/5 rounded-xl flex items-center justify-center text-[10px] font-bold text-white/40">Tools</div>
-          <div className="bg-white rounded-xl flex items-center justify-center text-[10px] font-bold text-black/80">Scalable</div>
-          <div className="col-span-2 bg-white rounded-2xl flex flex-col items-center justify-center p-4">
-            <div className="text-3xl font-bold text-black leading-none">Web</div>
-            <div className="mt-4 text-[11px] font-bold text-black">Presence</div>
-            <div className="text-[9px] text-black/40 uppercase">Internal Tools</div>
+        <div className="w-[55%] grid grid-cols-2 gap-3">
+          <div className="bg-emerald-500/90 rounded-xl flex items-center justify-center text-[10px] font-black uppercase tracking-widest text-black">Responsive</div>
+          <div className="bg-emerald-500/90 rounded-xl flex items-center justify-center text-[10px] font-black uppercase tracking-widest text-black">UX/UI</div>
+          <div className="bg-white/5 border border-white/10 rounded-xl flex items-center justify-center text-[10px] font-bold uppercase tracking-widest text-white/40">Tools</div>
+          <div className="bg-white rounded-xl flex items-center justify-center text-[10px] font-black uppercase tracking-widest text-black">Scalable</div>
+          <div className="col-span-2 bg-white rounded-2xl flex flex-col items-center justify-center p-6 shadow-2xl">
+            <div className="text-4xl font-black text-black tracking-tighter leading-none mb-1">Web</div>
+            <div className="text-[11px] font-black text-black uppercase tracking-widest">Presence</div>
+            <div className="mt-2 text-[8px] text-black/40 font-bold uppercase tracking-widest">Internal Tools</div>
           </div>
         </div>
       </div>
@@ -194,7 +197,7 @@ export function Services() {
                     </div>
                   </div>
                   
-                  <h3 className="text-3xl md:text-4xl font-bold text-white mb-6 leading-tight font-display group-hover:text-emerald-400 transition-colors duration-300">
+                  <h3 className="text-3xl md:text-4xl font-bold text-white mb-6 leading-tight font-display">
                     {service.title}
                   </h3>
                   
