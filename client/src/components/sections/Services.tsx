@@ -175,53 +175,62 @@ export function Services() {
   return (
     <section id="services" className="py-24 relative bg-background">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="flex flex-col gap-8 max-w-6xl mx-auto">
-          {services.map((service, index) => (
-            <motion.div
-              key={index}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: index * 0.1 }}
-              className="group relative"
-            >
-              <div className="absolute inset-0 bg-emerald-500/20 rounded-[2.5rem] blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
-              
-              <div className="relative bg-[#0a0a0a]/90 backdrop-blur-2xl border border-white/5 rounded-[2rem] overflow-hidden flex flex-col md:flex-row h-auto md:h-[300px]">
-                {/* Text Content */}
-                <div className="flex-1 p-8 md:p-10 flex flex-col justify-center">
-                  <div className="flex items-center gap-2 mb-6">
-                    <div className="bg-white/5 border border-white/10 px-3 py-1.5 rounded-lg flex items-center gap-2">
-                      <service.badgeIcon size={14} className="text-emerald-400" />
-                      <span className="text-[10px] font-semibold text-white/90 tracking-wide uppercase">{service.badge}</span>
+        <div className="flex flex-col gap-12 max-w-6xl mx-auto">
+          <div className="text-center">
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4 font-display">
+              Our Core Services
+            </h2>
+            <div className="w-16 h-1 bg-emerald-500 mx-auto rounded-full" />
+          </div>
+          
+          <div className="flex flex-col gap-8">
+            {services.map((service, index) => (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6, delay: index * 0.1 }}
+                className="group relative"
+              >
+                <div className="absolute inset-0 bg-emerald-500/20 rounded-[2.5rem] blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
+                
+                <div className="relative bg-[#0a0a0a]/90 backdrop-blur-2xl border border-white/5 rounded-[2rem] overflow-hidden flex flex-col md:flex-row h-auto md:h-[300px]">
+                  {/* Text Content */}
+                  <div className="flex-1 p-8 md:p-10 flex flex-col justify-center">
+                    <div className="flex items-center gap-2 mb-6">
+                      <div className="bg-white/5 border border-white/10 px-3 py-1.5 rounded-lg flex items-center gap-2">
+                        <service.badgeIcon size={14} className="text-emerald-400" />
+                        <span className="text-[10px] font-semibold text-white/90 tracking-wide uppercase">{service.badge}</span>
+                      </div>
+                    </div>
+                    
+                    <h3 className="text-2xl md:text-3xl font-bold text-emerald-400 mb-4 leading-tight font-display">
+                      {service.title}
+                    </h3>
+                    
+                    <div className="space-y-3">
+                      {service.features.map((feature, fIndex) => (
+                        <div key={fIndex} className="flex items-center gap-2.5 text-sm text-white/70">
+                          <div className="w-4 h-4 rounded-full bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center">
+                            <CheckCircle2 size={10} className="text-emerald-500" />
+                          </div>
+                          <span className="font-medium">{feature}</span>
+                        </div>
+                      ))}
                     </div>
                   </div>
-                  
-                  <h3 className="text-2xl md:text-3xl font-bold text-emerald-400 mb-4 leading-tight font-display">
-                    {service.title}
-                  </h3>
-                  
-                  <div className="space-y-3">
-                    {service.features.map((feature, fIndex) => (
-                      <div key={fIndex} className="flex items-center gap-2.5 text-sm text-white/70">
-                        <div className="w-4 h-4 rounded-full bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center">
-                          <CheckCircle2 size={10} className="text-emerald-500" />
-                        </div>
-                        <span className="font-medium">{feature}</span>
-                      </div>
-                    ))}
+
+                  {/* Visual Content Area */}
+                  <div className="flex-1 bg-gradient-to-r from-emerald-500/[0.08] to-transparent flex items-center justify-center p-6">
+                     <div className="w-full h-full max-w-[480px] scale-90">
+                        {service.visual}
+                     </div>
                   </div>
                 </div>
-
-                {/* Visual Content Area */}
-                <div className="flex-1 bg-gradient-to-r from-emerald-500/[0.08] to-transparent flex items-center justify-center p-6">
-                   <div className="w-full h-full max-w-[480px] scale-90">
-                      {service.visual}
-                   </div>
-                </div>
-              </div>
-            </motion.div>
-          ))}
+              </motion.div>
+            ))}
+          </div>
         </div>
       </div>
     </section>
