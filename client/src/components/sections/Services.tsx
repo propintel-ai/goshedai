@@ -5,10 +5,10 @@ import itIcon from "@assets/generated_images/3d_icon_for_it_support.png";
 
 const services = [
   {
-    title: "AI & Business Process Automation",
+    title: "Business Process Automation",
     badge: "Automation",
     badgeIcon: Zap,
-    features: ["End-to-end process management", "Multi-platform AI integration"],
+    features: ["End-to-end process management", "AI-powered workflow optimization", "Save time & money through automation"],
     visual: (
       <div className="relative w-full h-full flex flex-col justify-center px-8">
         <div className="flex items-center gap-4 mb-2">
@@ -60,29 +60,29 @@ const services = [
   },
   {
     title: "Proactive IT Management",
-    badge: "Branding",
+    badge: "IT Support",
     badgeIcon: Laptop,
-    features: ["Visual identity experts", "Brand messaging that converts"],
+    features: ["Managed IT support & systems", "Virtual AI-driven IT department", "Proactive system management"],
     visual: (
       <div className="relative w-full h-full bg-black/40 rounded-[2rem] border border-white/5 p-6 flex gap-3 overflow-hidden">
         <div className="w-[45%] flex flex-col gap-2">
           <div className="flex-1 rounded-2xl overflow-hidden relative group">
             <img src={itIcon} alt="IT" className="w-full h-full object-cover" />
             <div className="absolute bottom-3 left-3 flex items-center gap-2 px-2 py-1 bg-black/60 backdrop-blur-md rounded-lg border border-white/10">
-              <div className="w-3 h-3 bg-orange-500 rounded-sm" />
-              <span className="text-[10px] font-bold text-white">Brandong</span>
+              <div className="w-3 h-3 bg-emerald-500 rounded-sm" />
+              <span className="text-[10px] font-bold text-white">Support</span>
             </div>
           </div>
         </div>
         <div className="w-[55%] grid grid-cols-2 gap-2">
-          <div className="bg-orange-600 rounded-xl flex items-center justify-center text-[10px] font-bold text-white/90">Primary</div>
-          <div className="bg-yellow-500 rounded-xl flex items-center justify-center text-[10px] font-bold text-black/80">Second</div>
-          <div className="bg-[#1a1a1a] border border-white/5 rounded-xl flex items-center justify-center text-[10px] font-bold text-white/40">Addit</div>
-          <div className="bg-white rounded-xl flex items-center justify-center text-[10px] font-bold text-black/80">White</div>
+          <div className="bg-emerald-600 rounded-xl flex items-center justify-center text-[10px] font-bold text-white/90">Uptime</div>
+          <div className="bg-emerald-500 rounded-xl flex items-center justify-center text-[10px] font-bold text-black/80">Support</div>
+          <div className="bg-[#1a1a1a] border border-white/5 rounded-xl flex items-center justify-center text-[10px] font-bold text-white/40">Active</div>
+          <div className="bg-white rounded-xl flex items-center justify-center text-[10px] font-bold text-black/80">Monitor</div>
           <div className="col-span-2 bg-white rounded-2xl flex flex-col items-center justify-center p-4">
-            <div className="text-3xl font-bold text-black leading-none">Aa</div>
-            <div className="mt-4 text-[11px] font-bold text-black">The font</div>
-            <div className="text-[9px] text-black/40 uppercase">Semibold</div>
+            <div className="text-3xl font-bold text-black leading-none">AI</div>
+            <div className="mt-4 text-[11px] font-bold text-black">Driven Support</div>
+            <div className="text-[9px] text-black/40 uppercase">Always On</div>
           </div>
         </div>
       </div>
@@ -90,83 +90,77 @@ const services = [
   },
   {
     title: "Cybersecurity Hardening",
-    badge: "Campaign Setup",
+    badge: "Security",
     badgeIcon: Shield,
-    features: ["Multi-platform integration", "End-to-end management"],
+    features: ["Hardening & monitoring", "Comprehensive threat protection", "Real-time security insights"],
     visual: (
       <div className="relative w-full h-full flex flex-col justify-center px-8">
         <div className="flex items-center gap-4 mb-2">
-          <div className="text-3xl font-bold text-white">10%</div>
+          <div className="text-3xl font-bold text-white">100%</div>
           <div className="flex items-center gap-1 text-emerald-400 text-xs font-medium">
-            <ArrowUpRight size={14} />
-            Increased vs Last week
+            <Shield size={14} />
+            Protection Active
           </div>
         </div>
         
         <div className="flex items-center gap-4 relative py-4">
           <div className="w-14 h-14 rounded-full bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center relative">
-            <div className="absolute inset-0 bg-emerald-500/20 rounded-full animate-ping" />
-            <div className="w-6 h-6 bg-emerald-500 rounded-lg rotate-45" />
+            <div className="absolute inset-0 bg-emerald-500/20 rounded-full animate-pulse" />
+            <Shield className="w-6 h-6 text-emerald-500" />
           </div>
           
           <div className="flex-1 h-[2px] bg-emerald-500/20 relative">
-            <div className="absolute inset-0 bg-emerald-500/40" style={{ width: '60%' }} />
+            <div className="absolute inset-0 bg-emerald-500/40" style={{ width: '100%' }} />
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 px-6 py-2 bg-[#0a0a0a] border border-emerald-500/30 rounded-full text-[11px] text-white font-medium whitespace-nowrap">
-              Boost Performance
+              System Hardened
             </div>
           </div>
 
           <div className="w-48 h-28 bg-[#0a0a0a] border border-emerald-500/20 rounded-2xl p-4 flex flex-col justify-center items-center relative overflow-hidden">
             <div className="absolute inset-0 bg-emerald-500/5" />
-            <svg className="w-full h-full" viewBox="0 0 100 50">
-              <path d="M 10 45 A 40 40 0 0 1 90 45" fill="none" stroke="rgba(255,255,255,0.1)" strokeWidth="8" strokeLinecap="round" />
-              <motion.path 
-                d="M 10 45 A 40 40 0 0 1 90 45" 
-                fill="none" 
-                stroke="#10b981" 
-                strokeWidth="8" 
-                strokeLinecap="round"
-                initial={{ pathLength: 0 }}
-                animate={{ pathLength: 0.75 }}
-                transition={{ duration: 2, ease: "easeOut" }}
-              />
-              <text x="50" y="42" textAnchor="middle" fill="white" className="text-[12px] font-bold">75%</text>
-            </svg>
+            <div className="text-center">
+              <div className="text-xs text-white/40 mb-1 font-mono">ENCRYPTION</div>
+              <div className="text-lg font-bold text-white font-mono">SECURE</div>
+              <div className="mt-2 flex gap-1 justify-center">
+                {[1, 2, 3, 4].map(i => (
+                  <div key={i} className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse" style={{ animationDelay: `${i * 0.2}s` }} />
+                ))}
+              </div>
+            </div>
           </div>
         </div>
         
         <div className="flex gap-8 text-[10px] font-mono text-white/40 mt-2">
-          <div className="flex gap-2"><span>Profit :</span> <span className="text-white/60">Product S : $7,500</span></div>
-          <div className="flex gap-2 ml-10"><span>Product A : $4,700</span></div>
+          <div className="flex gap-2"><span>Status :</span> <span className="text-emerald-400">Threats Neutralized</span></div>
         </div>
       </div>
     )
   },
   {
     title: "Web & Internal Tools",
-    badge: "Branding",
+    badge: "Web Presence",
     badgeIcon: MonitorSmartphone,
-    features: ["Visual identity experts", "Brand messaging that converts"],
+    features: ["Web presence & online growth", "Custom internal business tools", "Modern digital solutions"],
     visual: (
       <div className="relative w-full h-full bg-black/40 rounded-[2rem] border border-white/5 p-6 flex gap-3 overflow-hidden">
         <div className="w-[45%] flex flex-col gap-2">
-          <div className="flex-1 rounded-2xl overflow-hidden relative group">
-            <img src={itIcon} alt="IT" className="w-full h-full object-cover" />
+          <div className="flex-1 rounded-2xl overflow-hidden relative group border border-white/10">
+            <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/20 to-transparent" />
             <div className="absolute bottom-3 left-3 flex items-center gap-2 px-2 py-1 bg-black/60 backdrop-blur-md rounded-lg border border-white/10">
-              <div className="w-3 h-3 bg-orange-500 rounded-sm" />
-              <span className="text-[10px] font-bold text-white">Brandong</span>
+              <div className="w-3 h-3 bg-emerald-500 rounded-sm" />
+              <span className="text-[10px] font-bold text-white">Web</span>
             </div>
           </div>
         </div>
         <div className="w-[55%] grid grid-cols-2 gap-2">
-          <div className="bg-orange-600 rounded-xl flex items-center justify-center text-[10px] font-bold text-white/90">Primary</div>
-          <div className="bg-yellow-500 rounded-xl flex items-center justify-center text-[10px] font-bold text-black/80">Second</div>
-          <div className="bg-[#1a1a1a] border border-white/5 rounded-xl flex items-center justify-center text-[10px] font-bold text-white/40">Addit</div>
-          <div className="bg-white rounded-xl flex items-center justify-center text-[10px] font-bold text-black/80">White</div>
+          <div className="bg-emerald-600 rounded-xl flex items-center justify-center text-[10px] font-bold text-white/90">Responsive</div>
+          <div className="bg-emerald-500 rounded-xl flex items-center justify-center text-[10px] font-bold text-black/80">UX/UI</div>
+          <div className="bg-[#1a1a1a] border border-white/5 rounded-xl flex items-center justify-center text-[10px] font-bold text-white/40">Tools</div>
+          <div className="bg-white rounded-xl flex items-center justify-center text-[10px] font-bold text-black/80">Scalable</div>
           <div className="col-span-2 bg-white rounded-2xl flex flex-col items-center justify-center p-4">
-            <div className="text-3xl font-bold text-black leading-none">Aa</div>
-            <div className="mt-4 text-[11px] font-bold text-black">The font</div>
-            <div className="text-[9px] text-black/40 uppercase">Semibold</div>
+            <div className="text-3xl font-bold text-black leading-none">Web</div>
+            <div className="mt-4 text-[11px] font-bold text-black">Presence</div>
+            <div className="text-[9px] text-black/40 uppercase">Internal Tools</div>
           </div>
         </div>
       </div>
