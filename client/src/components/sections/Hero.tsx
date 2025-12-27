@@ -4,7 +4,7 @@ import { Users, TrendingUp, CheckCircle2 } from "lucide-react";
 
 export function Hero() {
   return (
-    <div className="relative min-h-screen flex items-center pt-20 overflow-hidden bg-background">
+    <div className="relative min-h-[85vh] flex items-center pt-16 overflow-hidden bg-background">
       {/* Dynamic Connection Lines */}
       <svg className="absolute inset-0 w-full h-full pointer-events-none opacity-20" xmlns="http://www.w3.org/2000/svg">
         <motion.path
@@ -55,22 +55,22 @@ export function Hero() {
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="text-center mb-12"
+            className="text-center mb-8"
           >
-            <div className="inline-block text-sm font-medium text-primary mb-4 px-3 py-1 rounded-full border border-primary/20 bg-primary/10">
+            <div className="inline-block text-xs font-medium text-primary mb-3 px-3 py-1 rounded-full border border-primary/20 bg-primary/10">
               Your Virtual AI-Driven IT Department
             </div>
-            <h1 className="text-6xl md:text-7xl font-display font-bold leading-[1.1] text-white mb-6">
+            <h1 className="text-5xl md:text-6xl font-display font-bold leading-[1.1] text-white mb-4">
               Run Smarter, <br />
               <span className="text-primary">Safer & Faster.</span>
             </h1>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8">
+            <p className="text-base text-muted-foreground max-w-2xl mx-auto mb-6">
               One platform for AI automation, managed IT support, cybersecurity, and web solutions. Your single partner for digital transformation.
             </p>
           </motion.div>
 
           {/* Dashboard Cards Grid - Compact Modern Design */}
-          <div className="grid md:grid-cols-2 gap-4 mb-12 max-w-4xl mx-auto relative">
+          <div className="grid md:grid-cols-2 gap-4 mb-8 max-w-4xl mx-auto relative">
             {/* Animated Connector Line between columns */}
             <div className="hidden md:block absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-px h-full bg-gradient-to-b from-transparent via-primary/20 to-transparent">
               <motion.div 

@@ -19,13 +19,13 @@ const solutions = [
 
 export function Features() {
   return (
-    <section className="py-24 bg-background relative overflow-hidden">
+    <section className="py-16 bg-background relative overflow-hidden">
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/5 rounded-full blur-3xl" />
 
       <div className="container relative z-10 mx-auto px-4 md:px-6">
-        <div className="text-center max-w-3xl mx-auto mb-20">
-          <div className="text-sm text-primary font-medium mb-4">The Gap We Close</div>
-          <h2 className="text-4xl md:text-5xl font-display font-bold mb-4">
+        <div className="text-center max-w-3xl mx-auto mb-12">
+          <div className="text-xs text-primary font-medium mb-3 uppercase tracking-widest">The Gap We Close</div>
+          <h2 className="text-3xl md:text-4xl font-display font-bold mb-3">
             Stop struggling with IT.<br />
             <span className="text-primary">Start scaling with confidence.</span>
           </h2>

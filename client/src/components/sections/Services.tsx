@@ -173,17 +173,17 @@ const services = [
 
 export function Services() {
   return (
-    <section id="services" className="py-24 relative bg-background">
+    <section id="services" className="py-16 relative bg-background">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="flex flex-col gap-12 max-w-6xl mx-auto">
+        <div className="flex flex-col gap-10 max-w-6xl mx-auto">
           <div className="text-center">
-            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4 font-display">
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-3 font-display">
               Our Core Services
             </h2>
             <div className="w-16 h-1 bg-emerald-500 mx-auto rounded-full" />
           </div>
           
-          <div className="flex flex-col gap-8">
+          <div className="flex flex-col gap-6">
             {services.map((service, index) => (
               <motion.div
                 key={index}
