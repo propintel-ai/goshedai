@@ -4,27 +4,31 @@ import logo from "@assets/goshed_logo.png";
 
 export function Footer() {
   return (
-    <footer className="bg-background border-t border-white/10">
-      <div className="container mx-auto px-4 md:px-6 py-16">
-        <div className="grid md:grid-cols-4 gap-8 mb-12">
+    <footer className="bg-[#020817] border-t border-white/5">
+      <div className="container mx-auto px-4 md:px-6 py-20">
+        <div className="grid md:grid-cols-4 gap-12 mb-20">
           {/* Brand */}
-          <div className="md:col-span-1">
-            <Link href="/" className="cursor-pointer mb-6 block">
+          <div className="md:col-span-1 space-y-6">
+            <Link href="/" className="cursor-pointer block">
               <img src={logo} alt="goshed.ai" className="h-8 w-auto" />
             </Link>
-            <p className="text-sm text-muted-foreground mb-6">
-              Your virtual AI-driven IT department. Run smarter, safer, faster.
+            <p className="text-sm text-white/40 leading-relaxed">
+              Your virtual AI-driven IT department. <br /> Run smarter, safer, faster.
             </p>
-            <div className="space-y-3">
-              <div className="flex items-center gap-2">
-                <Phone className="w-4 h-4 text-primary" />
-                <a href="tel:+18885555743" className="text-sm text-muted-foreground hover:text-white transition-colors">
+            <div className="space-y-4">
+              <div className="flex items-center gap-3 group cursor-pointer">
+                <div className="w-8 h-8 rounded-full bg-emerald-500/10 flex items-center justify-center group-hover:bg-emerald-500/20 transition-all">
+                  <Phone className="w-4 h-4 text-emerald-500" />
+                </div>
+                <a href="tel:+18885555743" className="text-sm font-bold text-white/60 hover:text-emerald-400 transition-colors">
                   (888) 555-SHED
                 </a>
               </div>
-              <div className="flex items-center gap-2">
-                <Mail className="w-4 h-4 text-primary" />
-                <a href="mailto:hello@goshed.ai" className="text-sm text-muted-foreground hover:text-white transition-colors">
+              <div className="flex items-center gap-3 group cursor-pointer">
+                <div className="w-8 h-8 rounded-full bg-emerald-500/10 flex items-center justify-center group-hover:bg-emerald-500/20 transition-all">
+                  <Mail className="w-4 h-4 text-emerald-500" />
+                </div>
+                <a href="mailto:hello@goshed.ai" className="text-sm font-bold text-white/60 hover:text-emerald-400 transition-colors">
                   hello@goshed.ai
                 </a>
               </div>

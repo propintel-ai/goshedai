@@ -176,11 +176,14 @@ export function Services() {
     <section id="services" className="py-16 relative bg-background">
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col gap-10 max-w-6xl mx-auto">
-          <div className="text-center">
-            <h2 className="text-3xl md:text-4xl font-bold text-white mb-3 font-display">
-              Our Core Services
+          <div className="text-center max-w-2xl mx-auto mb-16">
+            <h2 className="text-3xl md:text-5xl font-bold text-white mb-4 font-display leading-tight tracking-tight">
+              Chosen by growing brands <br />
+              <span className="text-emerald-400">from strategy to success.</span>
             </h2>
-            <div className="w-16 h-1 bg-emerald-500 mx-auto rounded-full" />
+            <p className="text-sm md:text-base text-white/40 font-medium leading-relaxed">
+              Helping businesses stay ahead in a fast-changing digital landscape with measurable growth.
+            </p>
           </div>
           
           <div className="flex flex-col gap-6">

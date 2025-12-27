@@ -57,15 +57,15 @@ export function Hero() {
             transition={{ duration: 0.5 }}
             className="text-center mb-8"
           >
-            <div className="inline-block text-xs font-medium text-primary mb-3 px-3 py-1 rounded-full border border-primary/20 bg-primary/10">
-              Your Virtual AI-Driven IT Department
+            <div className="inline-block text-xs font-bold text-emerald-400 mb-4 px-3 py-1 rounded-full border border-emerald-500/20 bg-emerald-500/5 uppercase tracking-[0.2em]">
+              The Virtual IT Department
             </div>
-            <h1 className="text-5xl md:text-6xl font-display font-bold leading-[1.1] text-white mb-4">
-              Run Smarter, <br />
-              <span className="text-primary">Safer & Faster.</span>
+            <h1 className="text-5xl md:text-6xl lg:text-7xl font-display font-bold leading-[1.1] text-white mb-6 tracking-tight">
+              Elevate Your Brand <br />
+              <span className="text-emerald-400 text-glow-emerald italic">With Impact.</span>
             </h1>
-            <p className="text-base text-muted-foreground max-w-2xl mx-auto mb-6">
-              One platform for AI automation, managed IT support, cybersecurity, and web solutions. Your single partner for digital transformation.
+            <p className="text-base md:text-lg text-white/60 max-w-2xl mx-auto mb-10 leading-relaxed">
+              We provide digital strategies that drive visibility, engagement, and business results. Your single partner for digital transformation.
             </p>
           </motion.div>
 

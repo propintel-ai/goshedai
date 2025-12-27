@@ -25,16 +25,17 @@ const testimonials = [
 
 export function Testimonials() {
   return (
-    <section className="py-24 bg-background/50 relative overflow-hidden">
-      <div className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-secondary/5 rounded-full blur-3xl translate-y-1/2 translate-x-1/2" />
+    <section className="py-24 bg-[#020817] relative overflow-hidden">
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[600px] bg-emerald-500/5 blur-[120px] rounded-full pointer-events-none" />
 
       <div className="container relative z-10 mx-auto px-4 md:px-6">
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-3xl md:text-5xl font-display font-bold mb-4">
+        <div className="text-center max-w-3xl mx-auto mb-20">
+          <div className="inline-block text-[10px] font-bold text-emerald-400 mb-4 px-3 py-1 rounded-full border border-emerald-500/20 bg-emerald-500/5 uppercase tracking-[0.2em]">Testimonials</div>
+          <h2 className="text-4xl md:text-5xl font-display font-bold mb-4 text-white">
             What Our Clients Say
           </h2>
-          <p className="text-lg text-muted-foreground">
-            Join hundreds of businesses that are scaling faster with Goshed.ai
+          <p className="text-sm text-white/40 font-medium tracking-wide">
+            Helping large brands grow, scale and automate smarter every day.
           </p>
         </div>
 
@@ -47,20 +48,25 @@ export function Testimonials() {
               viewport={{ once: true }}
               transition={{ delay: i * 0.1 }}
             >
-              <Card className="bg-card/40 border-white/5 backdrop-blur-sm hover:border-primary/50 transition-colors">
-                <CardContent className="pt-6">
-                  <div className="flex gap-1 mb-4">
-                    {[...Array(testimonial.rating)].map((_, i) => (
-                      <Star key={i} className="w-4 h-4 fill-primary text-primary" />
-                    ))}
-                  </div>
-                  <p className="text-foreground mb-6 leading-relaxed">"{testimonial.content}"</p>
+              <div className="p-8 bg-[#0a0a0a]/50 border border-white/5 rounded-2xl backdrop-blur-sm relative group hover:border-emerald-500/20 transition-all">
+                <div className="flex gap-1.5 mb-6">
+                  <span className="text-sm font-bold text-white mr-1">5.0</span>
+                  {[...Array(5)].map((_, i) => (
+                    <Star key={i} className="w-4 h-4 fill-emerald-400 text-emerald-400" />
+                  ))}
+                </div>
+                <h4 className="text-lg font-bold text-white mb-4">"{testimonial.content.split('.')[0]}."</h4>
+                <p className="text-sm text-white/50 mb-8 leading-relaxed">
+                  {testimonial.content}
+                </p>
+                <div className="flex items-center gap-3">
+                  <div className="w-10 h-10 rounded-full bg-emerald-500/20" />
                   <div>
-                    <p className="font-semibold text-white">{testimonial.name}</p>
-                    <p className="text-sm text-muted-foreground">{testimonial.role}</p>
+                    <p className="text-sm font-bold text-white">{testimonial.name}</p>
+                    <p className="text-[10px] font-bold text-emerald-400/60 uppercase tracking-widest">{testimonial.role}</p>
                   </div>
-                </CardContent>
-              </Card>
+                </div>
+              </div>
             </motion.div>
           ))}
         </div>
