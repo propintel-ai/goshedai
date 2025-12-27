@@ -194,7 +194,7 @@ export function Services() {
                     </div>
                   </div>
                   
-                  <h3 className="text-3xl md:text-4xl font-bold text-white mb-6 leading-tight font-display">
+                  <h3 className="text-3xl md:text-4xl font-bold text-white mb-6 leading-tight font-display group-hover:text-emerald-400 transition-colors duration-300">
                     {service.title}
                   </h3>
                   
