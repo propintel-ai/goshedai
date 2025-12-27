@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { Check, Phone, Mail, TrendingUp, Zap, Clock, ShieldCheck } from "lucide-react";
-import personImg from "@assets/generated_images/smiling_professional_woman_on_transparent_background.png";
+import { Check, Phone, Mail, TrendingUp } from "lucide-react";
+import personImg from "@assets/generated_images/smiling_professional_person_for_technology_company_portrait.png";
 
 const features = [
   "Flat monthly pricing - no surprises",
@@ -131,94 +131,47 @@ export function Partnership() {
             </div>
 
             {/* Right Visual Area */}
-            <div className="relative order-1 lg:order-2 h-[550px] lg:h-[650px] flex items-center justify-center">
-              {/* Background-free Person Image */}
+            <div className="relative order-1 lg:order-2 h-[500px] lg:h-[600px] flex items-center justify-center">
+              {/* Overlapping Floating Cards */}
               <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
+                initial={{ opacity: 0, scale: 0.8 }}
+                whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
-                className="relative z-10 w-full max-w-md h-full flex items-end justify-center pointer-events-none"
+                className="relative z-10 w-full max-w-md aspect-[4/5] rounded-[3rem] overflow-hidden border border-white/10 bg-emerald-950/20"
               >
-                <img 
-                  src={personImg} 
-                  alt="Partnership" 
-                  className="w-full h-auto max-h-full object-contain filter drop-shadow-[0_20px_50px_rgba(16,185,129,0.2)]" 
-                />
+                <img src={personImg} alt="Partnership" className="w-full h-full object-cover grayscale-[0.2] contrast-[1.1]" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
               </motion.div>
 
-              {/* Floating 3D Insight Cards */}
-              
-              {/* Card 1: Enterprise Security */}
+              {/* Enterprise Security Card */}
               <motion.div
                 initial={{ opacity: 0, x: -50, y: -20 }}
                 whileInView={{ opacity: 1, x: 0, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ delay: 0.4, type: "spring", stiffness: 100 }}
-                className="absolute top-10 -left-4 lg:-left-16 z-20 p-5 bg-[#0a0a0a]/90 backdrop-blur-xl border border-white/10 rounded-2xl shadow-2xl max-w-[200px]"
+                transition={{ delay: 0.4 }}
+                className="absolute top-10 -left-4 lg:-left-20 z-20 p-5 bg-[#0a0a0a]/90 backdrop-blur-xl border border-white/10 rounded-2xl shadow-2xl max-w-[240px]"
               >
                 <div className="flex items-center gap-2 mb-2">
-                  <ShieldCheck className="w-4 h-4 text-emerald-400" />
-                  <span className="text-[10px] font-bold text-emerald-400 uppercase tracking-widest">Secured</span>
+                  <div className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse" />
+                  <span className="text-[10px] font-bold text-emerald-400 uppercase tracking-widest">Enterprise Security</span>
                 </div>
-                <p className="text-xs text-white/60 font-medium leading-tight">All systems protected 24/7 with enterprise-grade encryption.</p>
+                <p className="text-xs text-white/60 font-medium">All systems monitored and protected 24/7</p>
               </motion.div>
 
-              {/* Card 2: AI Automation (NEW) */}
-              <motion.div
-                initial={{ opacity: 0, x: 50, y: -80 }}
-                whileInView={{ opacity: 1, x: 0, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: 0.5, type: "spring", stiffness: 100 }}
-                className="absolute top-0 -right-4 lg:-right-10 z-20 p-5 bg-emerald-500 rounded-3xl shadow-[0_20px_40px_rgba(16,185,129,0.4)] max-w-[180px]"
-              >
-                <div className="flex items-center gap-2 mb-2">
-                  <Zap className="w-4 h-4 text-black" fill="currentColor" />
-                  <span className="text-[10px] font-bold text-black uppercase tracking-widest">Automation</span>
-                </div>
-                <p className="text-xs text-black/80 font-black leading-tight">Saving 45+ hours per month through custom AI workflows.</p>
-              </motion.div>
-
-              {/* Card 3: Response Time (NEW) */}
-              <motion.div
-                initial={{ opacity: 0, x: 80, y: 20 }}
-                whileInView={{ opacity: 1, x: 0, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: 0.7, type: "spring", stiffness: 100 }}
-                className="absolute top-1/2 -right-8 lg:-right-20 z-20 p-4 bg-[#0a0a0a]/95 backdrop-blur-xl border border-white/10 rounded-2xl shadow-2xl w-[200px]"
-              >
-                <div className="flex items-center justify-between mb-3">
-                  <div className="flex items-center gap-2">
-                    <Clock className="w-3.5 h-3.5 text-blue-400" />
-                    <span className="text-[9px] font-bold text-white/40 uppercase tracking-widest">Response</span>
-                  </div>
-                  <span className="text-[9px] font-black text-emerald-400 uppercase">Live</span>
-                </div>
-                <div className="flex items-baseline gap-1">
-                  <span className="text-3xl font-black text-white tracking-tighter">12</span>
-                  <span className="text-xs font-bold text-white/40 uppercase">min</span>
-                </div>
-                <div className="mt-3 h-1 w-full bg-white/5 rounded-full overflow-hidden">
-                  <motion.div 
-                    initial={{ width: 0 }}
-                    whileInView={{ width: '85%' }}
-                    transition={{ duration: 1.5, delay: 1 }}
-                    className="h-full bg-blue-500" 
-                  />
-                </div>
-              </motion.div>
-
-              {/* Card 4: Campaign Performance */}
+              {/* Campaign Performance Card */}
               <motion.div
                 initial={{ opacity: 0, x: -80, y: 80 }}
                 whileInView={{ opacity: 1, x: 0, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ delay: 0.6, type: "spring", stiffness: 100 }}
-                className="absolute bottom-10 -left-6 lg:-left-24 z-30 p-6 bg-black/95 backdrop-blur-2xl border border-white/10 rounded-3xl shadow-2xl w-[260px]"
+                transition={{ delay: 0.6 }}
+                className="absolute bottom-10 -left-6 lg:-left-32 z-30 p-6 bg-black/90 backdrop-blur-2xl border border-white/10 rounded-3xl shadow-2xl w-[280px]"
               >
                 <div className="flex items-center justify-between mb-4">
-                  <p className="text-[10px] font-bold text-white/90 uppercase tracking-widest">Performance</p>
-                  <div className="flex gap-1.5">
-                    {[1,2,3].map(i => <div key={i} className="w-1 h-1 bg-emerald-500 rounded-full animate-pulse" style={{ animationDelay: `${i*0.2}s` }} />)}
+                  <p className="text-xs font-bold text-white/90 uppercase tracking-widest">Campaign Performance</p>
+                  <div className="flex gap-1">
+                    <div className="w-1 h-1 bg-white/20 rounded-full" />
+                    <div className="w-1 h-1 bg-white/20 rounded-full" />
+                    <div className="w-1 h-1 bg-white/20 rounded-full" />
                   </div>
                 </div>
                 <div className="mb-4">
@@ -226,40 +179,69 @@ export function Partnership() {
                     <p className="text-4xl font-black text-white tracking-tighter">92.4%</p>
                     <span className="text-emerald-400 text-xs">📈</span>
                   </div>
+                  <p className="text-[10px] text-white/40 font-bold uppercase tracking-wider mt-1">engagement growth this week</p>
                 </div>
-                <div className="space-y-2.5">
+                <div className="space-y-2">
                   {[
-                    { label: 'Cloud', val: '85%' },
-                    { label: 'Sec', val: '95%' },
-                    { label: 'Auto', val: '70%' }
+                    { label: 'IG', val: '45%' },
+                    { label: 'TikTok', val: '85%' },
+                    { label: 'Ads', val: '65%' },
+                    { label: 'FB', val: '35%' }
                   ].map((bar, i) => (
                     <div key={i} className="flex items-center gap-3">
                       <span className="text-[8px] text-white/30 font-bold w-8 uppercase">{bar.label}</span>
-                      <div className="flex-1 h-1 bg-white/5 rounded-full overflow-hidden">
+                      <div className="flex-1 h-1.5 bg-white/5 rounded-full overflow-hidden">
                         <motion.div 
                           initial={{ width: 0 }}
                           whileInView={{ width: bar.val }}
-                          transition={{ duration: 1, delay: 0.9 + i * 0.1 }}
+                          transition={{ duration: 1, delay: 0.8 + i * 0.1 }}
                           className="h-full bg-emerald-500 rounded-full" 
                         />
                       </div>
                     </div>
                   ))}
                 </div>
+                <div className="flex justify-between mt-4 text-[7px] text-white/20 font-black uppercase tracking-[0.2em]">
+                  <span>Sat</span><span>Sat</span><span>Sat</span><span>Sat</span><span>Sat</span>
+                </div>
               </motion.div>
 
-              {/* Card 5: Jobs Completed Pill */}
+              {/* Professional Tone Card */}
+              <motion.div
+                initial={{ opacity: 0, x: 50, y: -40 }}
+                whileInView={{ opacity: 1, x: 0, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: 0.5 }}
+                className="absolute top-20 -right-4 lg:-right-24 z-20 p-6 bg-emerald-400 rounded-[2.5rem] shadow-2xl w-[260px]"
+              >
+                <div className="flex items-center gap-2 mb-4">
+                  <div className="w-2 h-2 bg-black rounded-full" />
+                  <span className="text-[10px] font-bold text-black uppercase tracking-widest">Professional tone</span>
+                </div>
+                <div className="flex gap-2 mb-4">
+                  {[1,2,3].map(i => (
+                    <div key={i} className="w-8 h-8 rounded-full bg-white/40 border border-white/20 flex items-center justify-center overflow-hidden">
+                      <div className="w-5 h-5 bg-black/10 rounded-full" />
+                    </div>
+                  ))}
+                </div>
+                <p className="text-[10px] text-black/60 font-bold leading-relaxed">
+                  We take pride in delivering unmatched digital marketing expertise.
+                </p>
+              </motion.div>
+
+              {/* Jobs Completed Pill */}
               <motion.div
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: 0.8 }}
-                className="absolute bottom-0 right-0 lg:right-4 z-30 flex items-center gap-3 px-5 py-3 bg-black/90 backdrop-blur-xl border border-white/10 rounded-2xl shadow-2xl"
+                className="absolute bottom-20 -right-6 lg:-right-16 z-30 flex items-center gap-3 px-5 py-3 bg-black/90 backdrop-blur-xl border border-white/10 rounded-2xl shadow-2xl"
               >
                 <div className="w-10 h-10 rounded-xl bg-blue-500/20 flex items-center justify-center">
                   <TrendingUp className="w-5 h-5 text-blue-400" />
                 </div>
-                <span className="text-sm font-bold text-white whitespace-nowrap">150+ Happy Clients</span>
+                <span className="text-sm font-bold text-white whitespace-nowrap">99+ Jobs Completed</span>
               </motion.div>
             </div>
           </div>
