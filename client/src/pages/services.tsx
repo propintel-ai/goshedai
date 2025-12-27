@@ -2,7 +2,8 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
-import { Zap, Cpu, Lock, Globe, CheckCircle2, TrendingUp } from "lucide-react";
+import { Card } from "@/components/ui/card";
+import { Zap, Cpu, Lock, Globe, CheckCircle2 } from "lucide-react";
 
 const services = [
   {
@@ -14,8 +15,7 @@ const services = [
       "Custom workflow automation",
       "API integrations & data synchronization",
       "Real-time monitoring & alerts"
-    ],
-    price: "Custom"
+    ]
   },
   {
     icon: Cpu,
@@ -26,8 +26,7 @@ const services = [
       "Remote support & patches",
       "System health monitoring",
       "Performance optimization"
-    ],
-    price: "Custom"
+    ]
   },
   {
     icon: Lock,
@@ -38,8 +37,7 @@ const services = [
       "2,847+ threats blocked monthly",
       "Compliance management",
       "Vulnerability assessments"
-    ],
-    price: "Custom"
+    ]
   },
   {
     icon: Globe,
@@ -50,41 +48,32 @@ const services = [
       "Custom dashboards",
       "Real-time reporting",
       "Mobile-responsive solutions"
-    ],
-    price: "Custom"
+    ]
   }
 ];
 
-export default function Services() {
+export default function ServicesPage() {
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen bg-background text-foreground selection:bg-primary/20 relative">
+      <div className="fixed inset-0 bg-grid-pattern pointer-events-none opacity-50" />
       <Navbar />
       
-      {/* Hero */}
-      <section className="pt-32 pb-20 relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-[700px] h-[700px] bg-primary/15 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3" />
-        
-        <div className="container relative z-10 mx-auto px-4 md:px-6">
+      <main className="relative z-10 pt-32 pb-20">
+        <section className="container mx-auto px-4 md:px-6">
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="max-w-3xl mx-auto text-center"
+            className="max-w-4xl mx-auto text-center mb-20"
           >
-            <h1 className="text-5xl md:text-6xl font-display font-bold mb-6">
-              Our Services
+            <h1 className="text-5xl md:text-6xl font-display font-bold mb-6 text-white leading-tight">
+              Our <span className="text-primary">Core Services</span>
             </h1>
-            <p className="text-lg text-muted-foreground mb-8">
-              Four integrated services that work together to transform your business. Choose what you need or bundle everything.
+            <p className="text-lg text-white/60 max-w-2xl mx-auto">
+              Integrated AI and IT solutions designed to help modern small businesses scale with confidence and security.
             </p>
           </motion.div>
-        </div>
-      </section>
 
-      {/* Services Grid */}
-      <section className="py-24 bg-background relative">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto mb-16">
+          <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto mb-20">
             {services.map((service, i) => (
               <motion.div
                 key={i}
@@ -94,61 +83,54 @@ export default function Services() {
                 transition={{ delay: i * 0.1 }}
                 className="group relative"
               >
-                <div className="absolute -inset-1 bg-linear-to-r from-primary via-primary to-transparent rounded-2xl opacity-20 blur-lg group-hover:opacity-30 transition-opacity" />
-                <div className="relative bg-card/60 border border-primary/20 backdrop-blur-xl rounded-2xl p-8">
-                  <div className="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center mb-4">
-                    <service.icon className="w-6 h-6 text-primary" />
+                <div className="absolute -inset-1 bg-gradient-to-r from-primary via-primary/50 to-transparent rounded-[2.5rem] opacity-0 group-hover:opacity-20 blur-xl transition-opacity duration-500" />
+                <Card className="relative bg-[#0a0a0a]/60 border border-white/5 backdrop-blur-2xl rounded-[2rem] p-10 h-full hover:border-primary/30 transition-all duration-500">
+                  <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-8 border border-primary/20 shadow-[0_0_20px_rgba(80,200,120,0.1)] group-hover:scale-110 transition-transform">
+                    <service.icon className="w-7 h-7 text-primary" />
                   </div>
                   
-                  <h3 className="text-2xl font-semibold mb-2">{service.title}</h3>
-                  <p className="text-muted-foreground mb-6">{service.description}</p>
+                  <h3 className="text-2xl font-bold text-white mb-4 font-display">{service.title}</h3>
+                  <p className="text-white/60 mb-8 leading-relaxed">{service.description}</p>
                   
-                  <div className="space-y-3 mb-6">
+                  <div className="space-y-4 mb-10">
                     {service.benefits.map((benefit, j) => (
-                      <div key={j} className="flex items-start gap-2">
-                        <CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-1" />
-                        <span className="text-sm text-muted-foreground">{benefit}</span>
+                      <div key={j} className="flex items-start gap-3">
+                        <div className="mt-1 w-5 h-5 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
+                          <CheckCircle2 className="w-3 h-3 text-primary" />
+                        </div>
+                        <span className="text-sm font-medium text-white/80">{benefit}</span>
                       </div>
                     ))}
                   </div>
                   
-                  <Button className="w-full bg-primary text-primary-foreground hover:bg-primary/90 rounded-lg">
+                  <Button className="w-full bg-primary hover:bg-primary/90 text-black font-black h-12 rounded-xl shadow-[0_0_20px_rgba(80,200,120,0.2)]">
                     Learn More
                   </Button>
-                </div>
+                </Card>
               </motion.div>
             ))}
           </div>
 
-          {/* Pricing Note */}
-          <div className="max-w-3xl mx-auto text-center">
-            <p className="text-muted-foreground mb-6">All services are part of a monthly subscription starting at $499/month. Mix and match based on your needs.</p>
-            <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 rounded-lg">
-              Get a Custom Quote
-            </Button>
-          </div>
-        </div>
-      </section>
-
-      {/* CTA Section */}
-      <section className="py-24 bg-gradient-to-b from-primary/10 to-transparent relative overflow-hidden">
-        <div className="container mx-auto px-4 md:px-6">
           <motion.div 
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="max-w-3xl mx-auto text-center"
+            initial={{ opacity: 0, scale: 0.95 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            className="max-w-4xl mx-auto bg-gradient-to-br from-primary/10 to-transparent border border-primary/20 rounded-[2.5rem] p-12 text-center backdrop-blur-sm"
           >
-            <h2 className="text-4xl font-display font-bold mb-4">Ready to Transform?</h2>
-            <p className="text-lg text-muted-foreground mb-8">
-              Let's discuss which services are right for your business.
+            <h2 className="text-3xl font-display font-bold text-white mb-4">Ready for a Smarter Business?</h2>
+            <p className="text-white/60 mb-8 max-w-xl mx-auto">
+              All services are available via a predictable monthly subscription. Let's build your custom roadmap today.
             </p>
-            <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 rounded-lg">
-              Schedule Free Consultation
-            </Button>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Button size="lg" className="bg-primary text-black font-black h-14 px-8 rounded-xl shadow-[0_0_20px_rgba(80,200,120,0.3)]">
+                Schedule Your Free Audit
+              </Button>
+              <Button size="lg" variant="outline" className="border-white/10 text-white h-14 px-8 rounded-xl hover:bg-white/5 transition-colors">
+                View All Pricing
+              </Button>
+            </div>
           </motion.div>
-        </div>
-      </section>
+        </section>
+      </main>
 
       <Footer />
     </div>
